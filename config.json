@@ -74,6 +74,33 @@
       "filterable": 1
     },
     {
+      "key": "cms_api_wujinapi_me_api_php_provide_vod",
+      "name": "无尽",
+      "type": 1,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_api_wujinapi_cc_api_php_provide_vod",
+      "name": "无尽资源②",
+      "type": 1,
+      "api": "https://api.wujinapi.cc/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "cms_api_wujinapi_net_api_php_provide_vod",
+      "name": "无尽资源③",
+      "type": 1,
+      "api": "https://api.wujinapi.net/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "cms_api_wujinapi_com_api_php_provide_vod",
       "name": "🎬无尽",
       "type": 1,
